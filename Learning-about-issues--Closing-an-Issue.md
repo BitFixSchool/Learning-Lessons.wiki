@@ -2,7 +2,7 @@ Issues can be used to track features that need to be implemented, bugs that need
 
 Issues should include a brief description or appropriate title related to the issue for the title. The description should include any relevant information you know about the bug you are trying to track using the issues or any information/requirements for a feature you are trying to implement.
 
-Issues can be closed when they are no longer relevant. I.E if the feature has been implemented, or the bug has been fixed. When closing an issue it is always good practice to comment on the issue you are closing with a few things:
+Issues can be closed when they are no longer relevant. To do this, simply just click the box next to the issue and "Mark as" closed. This will move it to the closed section and will count towards your completion. 
 
 What you fixed
 Where you fixed it
