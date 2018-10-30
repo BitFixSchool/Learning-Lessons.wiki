@@ -4,6 +4,9 @@ Issues should include a brief description or appropriate title related to the is
 
 Issues can be closed when they are no longer relevant. To do this, simply just click the box next to the issue and "Mark as" closed. This will move it to the closed section and will count towards your completion. 
 
+When closing an issue it is always good to leave a comment on the issue with:
+
+What was wrong
 What you fixed
 Where you fixed it
 How you fixed it
