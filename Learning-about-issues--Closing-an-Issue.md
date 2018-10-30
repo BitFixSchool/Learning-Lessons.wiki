@@ -7,4 +7,5 @@ Issues can be closed when they are no longer relevant. I.E if the feature has be
 What you fixed
 Where you fixed it
 How you fixed it
+
 By keeping track of these things when closing issues, it makes it easier to come back if a bug pops up in code again and you want to reference how you fixed it (or thought you fixed it) initially.
